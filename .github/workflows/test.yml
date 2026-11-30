@@ -31,7 +31,7 @@ jobs:
           - ruby-version: truffleruby-head
             experimental: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: ruby
         uses: ruby/setup-ruby@v1
         continue-on-error: ${{ matrix.experimental }}
