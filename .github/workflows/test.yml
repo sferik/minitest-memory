@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby-version: ["3.2", "3.3", "3.4", "4.0", "jruby", "truffleruby"]
+        ruby-version: ["3.2", "3.3", "3.4", "4.0", "4.1", "jruby", "truffleruby"]
         experimental: [false]
         include:
           - ruby-version: head
